@@ -1,0 +1,6 @@
+{
+  "version": "v0.1.0",
+  "image": "ghcr.io/YOUR_ORG/fire-core",
+  "channel": "stable"
+}
+
